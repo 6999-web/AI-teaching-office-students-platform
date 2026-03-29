@@ -1,0 +1,67 @@
+name: edu-platform
+
+services:
+  # 后端服务
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: edu-platform-backend
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=${DATABASE_URL:-mysql+pymysql://root:password@mysql:3306/edu_platform}
+      - SECRET_KEY=${SECRET_KEY:-your-secret-key-change-in-production}
+      - DEBUG=false
+      - CORS_ORIGINS=${CORS_ORIGINS:-https://www.gzyichenai.com,https://gzyichenai.com}
+      - COS_ENABLED=${COS_ENABLED:-false}
+    volumes:
+      - ./uploads:/app/uploads
+      - ./logs:/app/logs
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  # MySQL数据库
+  mysql:
+    image: mysql:8.0
+    container_name: edu-platform-mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:-password}
+      - MYSQL_DATABASE=edu_platform
+      - MYSQL_USER=edu_user
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD:-edu_password}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # 前端Nginx服务（可选）
+  # frontend:
+  #   image: nginx:alpine
+  #   container_name: edu-platform-frontend
+  #   restart: unless-stopped
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #   volumes:
+  #     - ./frontend/dist:/usr/share/nginx/html:ro
+  #     - ./nginx.conf:/etc/nginx/nginx.conf:ro
+  #   depends_on:
+  #     - backend
+
+volumes:
+  mysql_data:
+    driver: local
+
+# 网络配置
+networks:
+  default:
+    name: edu-platform-network

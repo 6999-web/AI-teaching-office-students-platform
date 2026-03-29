@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+# 敏感配置文件 - 不上传到远程仓库（含密钥等信息）
+.env
+.env.local
+.env.production
+!.env.example
+.idea/
+.vscode/
+node_modules/
+frontend/dist/
+frontend/uploads/
+backend/uploads/
+uploads/
+logs/
+*.log
+*.db
+.DS_Store
+*.swp
+*.swo
+dist/
+build/

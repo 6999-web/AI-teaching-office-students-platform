@@ -1,0 +1,564 @@
+2026-03-12 17:12:04,879	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-12 17:12:05,026	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 6954
+2026-03-12 17:12:05,418	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-12 17:12:05,418	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 17:12:05,418	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 17:12:05,418	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 17:12:05,530	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-12 17:12:05,627	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-12 17:12:05,627	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 17:12:05,627	[INFO]	(bot_dev.py:316)on_ready	机器人「小爱」准备就绪!
+2026-03-12 17:12:05,631	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:12:05,633	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:12:05,636	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:12:05,638	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:12:05,816	[INFO]	(bot_dev.py:342)on_ready	已加入的频道数量: 0
+2026-03-12 17:17:05,650	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:17:05,652	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:17:05,654	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:17:05,655	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:22:05,665	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:22:05,667	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:22:05,669	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:22:05,670	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:27:05,676	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:27:05,678	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:27:05,680	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:27:05,681	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:32:05,691	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:32:05,693	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:32:05,695	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:32:05,696	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:34:23,061	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  你好
+2026-03-12 17:34:24,874	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 你好👋！很高兴见到你，有什么可以帮助你的吗？
+2026-03-12 17:34:49,669	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  获取ai资讯
+2026-03-12 17:34:50,284	[INFO]	(bot_dev.py:475)on_group_at_message_create	AI资讯查询，回复: 获取资讯失败
+2026-03-12 17:37:05,705	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:37:05,707	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:37:05,709	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:37:05,711	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:40:34,494	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-12 17:40:34,599	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 5244
+2026-03-12 17:40:34,993	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-12 17:40:34,994	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 17:40:34,994	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 17:40:34,994	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 17:40:35,077	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-12 17:40:35,168	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-12 17:40:35,168	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 17:40:35,168	[INFO]	(bot_dev.py:376)on_ready	机器人「小爱」准备就绪!
+2026-03-12 17:40:35,171	[INFO]	(bot_dev.py:80)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:40:35,182	[INFO]	(bot_dev.py:96)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:40:35,184	[INFO]	(bot_dev.py:112)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:40:35,185	[INFO]	(bot_dev.py:128)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:40:35,377	[INFO]	(bot_dev.py:395)on_ready	已加入的频道数量: 0
+2026-03-12 17:40:53,785	[INFO]	(bot_dev.py:468)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:40:54,002	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:40:54,878	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 抱歉，AI服务暂时不可用，请稍后再试。
+2026-03-12 17:42:05,511	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 17:42:05,512	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 17:42:05,722	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:42:05,726	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:42:05,730	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:42:05,733	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:42:10,525	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 17:42:10,525	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 17:42:10,525	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 17:42:10,639	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 17:42:10,709	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 17:42:10,709	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 17:45:06,127	[INFO]	(bot_dev.py:468)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:45:06,363	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:45:07,227	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 抱歉，AI服务暂时不可用，请稍后再试。
+2026-03-12 17:45:35,548	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-12 17:45:35,664	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 4943
+2026-03-12 17:45:35,998	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-12 17:45:35,998	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 17:45:35,998	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 17:45:35,998	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 17:45:36,109	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-12 17:45:36,198	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-12 17:45:36,198	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 17:45:36,198	[INFO]	(bot_dev.py:376)on_ready	机器人「小爱」准备就绪!
+2026-03-12 17:45:36,202	[INFO]	(bot_dev.py:80)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:45:36,205	[INFO]	(bot_dev.py:96)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:45:36,210	[INFO]	(bot_dev.py:112)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:45:36,215	[INFO]	(bot_dev.py:128)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:45:36,389	[INFO]	(bot_dev.py:395)on_ready	已加入的频道数量: 0
+2026-03-12 17:45:39,714	[INFO]	(bot_dev.py:468)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:45:40,002	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:45:40,781	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 抱歉，AI服务暂时不可用，请稍后再试。
+2026-03-12 17:47:05,741	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:47:05,754	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:47:05,758	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:47:05,763	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:48:43,479	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-12 17:48:43,604	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 4755
+2026-03-12 17:48:44,009	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-12 17:48:44,010	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 17:48:44,010	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 17:48:44,010	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 17:48:44,110	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-12 17:48:44,212	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-12 17:48:44,212	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 17:48:44,212	[INFO]	(bot_dev.py:376)on_ready	机器人「小爱」准备就绪!
+2026-03-12 17:48:44,215	[INFO]	(bot_dev.py:80)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:48:44,217	[INFO]	(bot_dev.py:96)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:48:44,219	[INFO]	(bot_dev.py:112)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:48:44,222	[INFO]	(bot_dev.py:128)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:48:44,403	[INFO]	(bot_dev.py:395)on_ready	已加入的频道数量: 0
+2026-03-12 17:49:03,603	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:49:03,814	[INFO]	(bot_dev.py:486)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 17:49:04,558	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 抱歉，AI服务暂时不可用，请稍后再试。
+2026-03-12 17:52:05,781	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:52:05,783	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:52:05,787	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:52:05,791	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 17:53:49,204	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  你好
+2026-03-12 17:53:50,861	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 你好👋！很高兴见到你，有什么可以帮助你的吗？
+2026-03-12 17:54:22,636	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  你好
+2026-03-12 17:54:23,969	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 你好👋！很高兴见到你，有什么可以帮助你的吗？
+2026-03-12 17:57:05,804	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 17:57:05,806	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 17:57:05,807	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 17:57:05,809	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:02:05,820	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:02:05,822	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:02:05,825	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:02:05,827	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:07:05,839	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:07:05,841	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:07:05,842	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:07:05,844	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:12:05,855	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:12:05,857	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:12:05,859	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:12:05,860	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:12:10,621	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 18:12:10,621	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 18:12:15,637	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 18:12:15,638	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 18:12:15,638	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 18:12:15,757	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 18:12:15,835	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 18:12:15,835	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 18:12:23,373	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  
+2026-03-12 18:12:24,307	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 抱歉，AI服务暂时不可用，请稍后再试。
+2026-03-12 18:14:23,399	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:14:24,195	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败，请稍后重试
+2026-03-12 18:16:15,880	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:16:16,414	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败，请稍后重试
+2026-03-12 18:17:05,866	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:17:05,868	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:17:05,870	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:17:05,871	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:21:05,745	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:21:06,436	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败，请稍后重试
+2026-03-12 18:21:23,347	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:21:23,850	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败，请稍后重试
+2026-03-12 18:22:05,879	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:22:05,881	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:22:05,885	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:22:05,888	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:24:06,605	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:24:06,625	[WARNING]	(bot_dev.py:183)fetch_resources_from_api	获取资料失败: 'list' object has no attribute 'get'
+2026-03-12 18:24:07,206	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败
+2026-03-12 18:24:30,705	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  你好
+2026-03-12 18:24:31,990	[INFO]	(bot_dev.py:495)on_group_at_message_create	群聊AI智能回复: 你好👋！有什么可以帮助你的吗？
+2026-03-12 18:27:05,899	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:27:05,902	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:27:05,905	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:27:05,909	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:27:10,939	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:27:10,955	[WARNING]	(bot_dev.py:183)fetch_resources_from_api	获取资料失败: 'list' object has no attribute 'get'
+2026-03-12 18:27:11,484	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败
+2026-03-12 18:32:05,928	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:32:05,931	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:32:05,934	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:32:05,938	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:35:50,788	[INFO]	(bot_dev.py:440)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  有什么资料
+2026-03-12 18:35:50,804	[WARNING]	(bot_dev.py:183)fetch_resources_from_api	获取资料失败: 'list' object has no attribute 'get'
+2026-03-12 18:35:51,440	[INFO]	(bot_dev.py:451)on_group_at_message_create	资料查询，回复: 获取资料失败
+2026-03-12 18:37:05,943	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:37:05,945	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:37:05,947	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:37:05,949	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:42:05,967	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:42:05,970	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:42:05,974	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:42:05,978	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:42:15,738	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 18:42:15,738	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 18:42:20,745	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 18:42:20,746	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 18:42:20,746	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 18:42:20,858	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 18:42:20,923	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 18:42:20,923	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 18:47:05,993	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:47:05,995	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:47:05,997	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:47:05,999	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:52:06,009	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:52:06,011	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:52:06,013	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:52:06,015	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 18:57:06,024	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 18:57:06,026	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 18:57:06,028	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 18:57:06,029	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:02:06,035	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:02:06,037	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:02:06,039	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:02:06,041	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:07:06,053	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:07:06,056	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:07:06,058	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:07:06,059	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:12:06,076	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:12:06,078	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:12:06,080	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:12:06,081	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:12:20,839	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 19:12:20,839	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 19:12:25,853	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 19:12:25,853	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 19:12:25,853	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 19:12:25,975	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 19:12:26,224	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-12 19:12:26,302	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 19:12:26,302	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 19:17:06,093	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:17:06,095	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:17:06,096	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:17:06,098	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:22:06,107	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:22:06,109	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:22:06,110	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:22:06,112	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:27:06,124	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:27:06,127	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:27:06,129	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:27:06,131	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:32:06,145	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:32:06,147	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:32:06,149	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:32:06,150	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:37:06,165	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:37:06,167	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:37:06,169	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:37:06,172	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:42:06,186	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:42:06,188	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:42:06,190	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:42:06,191	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:42:25,956	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 19:42:25,957	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 19:42:30,959	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 19:42:30,959	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 19:42:30,959	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 19:42:31,093	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 19:42:31,167	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 19:42:31,167	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 19:47:06,195	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:47:06,197	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:47:06,199	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:47:06,201	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:52:06,212	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:52:06,214	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:52:06,215	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:52:06,217	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 19:57:06,227	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 19:57:06,229	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 19:57:06,230	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 19:57:06,232	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:02:06,248	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:02:06,249	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:02:06,251	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:02:06,253	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:07:06,262	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:07:06,265	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:07:06,267	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:07:06,270	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:12:06,275	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:12:06,277	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:12:06,279	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:12:06,280	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:12:31,076	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 20:12:31,076	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 20:12:36,077	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 20:12:36,077	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 20:12:36,077	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 20:12:36,168	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 20:12:36,229	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 20:12:36,230	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 20:17:06,292	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:17:06,295	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:17:06,300	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:17:06,304	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:22:06,317	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:22:06,320	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:22:06,325	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:22:06,329	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:27:06,348	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:27:06,351	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:27:06,355	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:27:06,357	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:32:06,367	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:32:06,370	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:32:06,374	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:32:06,377	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:37:06,383	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:37:06,386	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:37:06,390	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:37:06,394	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:42:06,408	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:42:06,412	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:42:06,415	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:42:06,419	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:42:36,149	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 20:42:36,150	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 20:42:41,161	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 20:42:41,161	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 20:42:41,161	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 20:42:41,264	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 20:42:41,337	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 20:42:41,337	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 20:47:06,437	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:47:06,440	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:47:06,445	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:47:06,450	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:52:06,462	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:52:06,465	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:52:06,469	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:52:06,472	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 20:57:06,485	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 20:57:06,488	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 20:57:06,492	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 20:57:06,494	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:02:06,510	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:02:06,513	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:02:06,517	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:02:06,520	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:07:06,539	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:07:06,543	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:07:06,547	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:07:06,551	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:12:06,562	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:12:06,566	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:12:06,569	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:12:06,572	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:12:41,242	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 21:12:41,243	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 21:12:46,254	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 21:12:46,254	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 21:12:46,254	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 21:12:46,376	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 21:12:46,577	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-12 21:12:46,964	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 21:12:46,965	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 21:17:06,579	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:17:06,582	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:17:06,586	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:17:06,589	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:22:06,606	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:22:06,609	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:22:06,613	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:22:06,617	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:27:06,625	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:27:06,628	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:27:06,632	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:27:06,636	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:32:06,644	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:32:06,647	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:32:06,649	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:32:06,652	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:37:06,665	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:37:06,669	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:37:06,671	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:37:06,673	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:42:06,680	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:42:06,682	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:42:06,685	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:42:06,688	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:42:46,349	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 21:42:46,349	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 21:42:51,353	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 21:42:51,353	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 21:42:51,353	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 21:42:51,478	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 21:42:51,567	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 21:42:51,567	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 21:47:06,702	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:47:06,704	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:47:06,707	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:47:06,711	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:52:06,727	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:52:06,730	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:52:06,735	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:52:06,739	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 21:57:06,755	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 21:57:06,758	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 21:57:06,760	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 21:57:06,764	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:02:06,781	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:02:06,783	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:02:06,785	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:02:06,789	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:07:06,800	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:07:06,805	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:07:06,810	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:07:06,815	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:12:06,821	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:12:06,824	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:12:06,827	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:12:06,831	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:12:51,458	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 22:12:51,458	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 22:12:56,472	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 22:12:56,472	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 22:12:56,472	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 22:12:56,584	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 22:12:56,673	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 22:12:56,673	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 22:17:06,847	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:17:06,849	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:17:06,852	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:17:06,855	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:22:06,872	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:22:06,875	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:22:06,879	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:22:06,883	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:27:06,891	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:27:06,893	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:27:06,895	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:27:06,897	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:32:06,913	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:32:06,917	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:32:06,920	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:32:06,923	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:37:06,941	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:37:06,945	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:37:06,949	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:37:06,957	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:42:06,972	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:42:06,975	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:42:06,978	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:42:06,981	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:42:56,563	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 22:42:56,563	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 22:43:01,576	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 22:43:01,576	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 22:43:01,576	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 22:43:01,702	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 22:43:01,777	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 22:43:01,777	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 22:47:06,994	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:47:06,997	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:47:07,000	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:47:07,004	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:52:07,020	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:52:07,022	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:52:07,026	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:52:07,031	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 22:57:07,046	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 22:57:07,049	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 22:57:07,052	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 22:57:07,055	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:02:07,072	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:02:07,075	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:02:07,078	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:02:07,081	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:07:07,093	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:07:07,096	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:07:07,099	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:07:07,104	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:12:07,113	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:12:07,116	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:12:07,118	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:12:07,122	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:13:01,680	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 23:13:01,681	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 23:13:06,697	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 23:13:06,697	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 23:13:06,697	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 23:13:06,798	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 23:13:06,991	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-12 23:13:07,049	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 23:13:07,050	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 23:17:07,134	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:17:07,137	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:17:07,140	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:17:07,143	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:22:07,155	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:22:07,158	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:22:07,161	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:22:07,164	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:27:07,172	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:27:07,175	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:27:07,180	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:27:07,183	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:32:07,189	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:32:07,192	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:32:07,197	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:32:07,202	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:37:07,211	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:37:07,214	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:37:07,217	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:37:07,221	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:42:07,226	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:42:07,229	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:42:07,233	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:42:07,237	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:43:06,778	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-12 23:43:06,778	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-12 23:43:11,780	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-12 23:43:11,780	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-12 23:43:11,780	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-12 23:43:11,915	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-12 23:43:11,982	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-12 23:43:11,982	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-12 23:47:07,255	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:47:07,259	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:47:07,263	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:47:07,267	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:52:07,271	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:52:07,274	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:52:07,276	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:52:07,279	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-12 23:57:07,301	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-12 23:57:07,305	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-12 23:57:07,308	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-12 23:57:07,321	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-13 00:02:07,337	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-13 00:02:07,340	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-13 00:02:07,343	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-13 00:02:07,347	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-13 00:07:07,357	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-13 00:07:07,360	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-13 00:07:07,364	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-13 00:07:07,368	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-13 00:12:07,386	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-13 00:12:07,389	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-13 00:12:07,392	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-13 00:12:07,395	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-13 00:13:11,894	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-13 00:13:11,894	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-13 00:13:16,909	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-13 00:13:16,910	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-13 00:13:16,910	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-13 00:13:16,999	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-13 00:13:17,069	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-13 00:13:17,069	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-13 00:17:07,404	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-13 00:17:07,406	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-13 00:17:07,409	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-13 00:17:07,411	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-13 00:22:07,425	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-13 00:22:07,432	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-13 00:22:07,437	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-13 00:22:07,441	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库
+2026-03-13 00:27:07,453	[INFO]	(bot_dev.py:72)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-13 00:27:07,456	[INFO]	(bot_dev.py:89)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-13 00:27:07,459	[INFO]	(bot_dev.py:109)fetch_skills_from_api	从API获取到 3 个技能（SKILL.md模式）
+2026-03-13 00:27:07,462	[INFO]	(bot_dev.py:126)fetch_knowledge_from_api	从API获取到 4 条知识库

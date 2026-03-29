@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>答辩现场大屏 - 响应式排行榜</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #1B63F2;
+            --accent-purple: #6366F1;
+            --bg-body: #F0F2F5;
+            --card-bg: #FFFFFF;
+            --text-main: #111827;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            overflow: hidden; /* 防止出现外层滚动条 */
+            height: 100vh;
+        }
+
+        .timer-font {
+            font-family: 'Monaco', 'Courier New', monospace;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* 隐藏滚动条但保留功能 */
+        .custom-scroll::-webkit-scrollbar {
+            width: 5px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #D1D5DB;
+            border-radius: 10px;
+        }
+
+        .status-pulse {
+            animation: pulse-ring 2s infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.5; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* 适配不同比例的容器 */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.05);
+        }
+    </style>
+</head>
+<body class="flex flex-col p-[2vw]">
+
+    <!-- 顶部状态栏：使用百分比间距 -->
+    <header class="flex justify-between items-center mb-[2vh]">
+        <div class="flex items-center gap-4">
+            <div class="bg-indigo-600 text-white p-3 rounded-2xl shadow-xl shadow-indigo-100">
+                <i class="fas fa-project-diagram text-2xl"></i>
+            </div>
+            <div>
+                <h1 class="text-[2vw] font-black text-gray-900 leading-none">AI 警务创新应用答辩看板</h1>
+                <p class="text-[0.9vw] text-indigo-500 font-bold mt-1 tracking-widest">GUANGXI POLICE UNIVERSITY · LIVE EVALUATION</p>
+            </div>
+        </div>
+        <div class="text-right">
+            <div class="text-[2.5vw] font-black text-gray-800 timer-font" id="current-time">16:47:06</div>
+            <div class="flex items-center justify-end gap-2">
+                <span class="w-2 h-2 bg-indigo-500 rounded-full animate-ping"></span>
+                <span class="text-[0.8vw] font-bold text-indigo-600 uppercase tracking-widest">Live Leaderboard System</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体：弹性布局适配屏幕高度 -->
+    <div class="flex-1 flex gap-[2vw] overflow-hidden">
+        
+        <!-- 左侧：执行核心 (占用约 60%) -->
+        <div class="flex-[1.5] flex flex-col gap-[2vh]">
+            <div class="glass-card flex-1 p-[3vw] rounded-[2vw] flex flex-col justify-between relative overflow-hidden">
+                <!-- 背景装饰 -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-indigo-50 rounded-full opacity-50"></div>
+                
+                <div class="flex justify-between items-start relative z-10">
+                    <div class="flex items-center gap-3">
+                        <div class="w-3 h-3 bg-indigo-500 rounded-full status-pulse"></div>
+                        <span class="text-[1.2vw] font-black text-gray-600">正在演示组 PRESENTING</span>
+                    </div>
+                    <div class="px-6 py-2 bg-indigo-600 text-white rounded-xl font-black text-[1.5vw] shadow-lg shadow-indigo-200">
+                        GROUP 02
+                    </div>
+                </div>
+
+                <div class="my-[4vh] relative z-10">
+                    <h2 class="text-[5vw] font-black text-gray-900 leading-tight mb-[2vh]">AI 智能识图分析系统</h2>
+                    
+                    <div class="flex flex-wrap gap-4 mt-8">
+                        <div class="flex-1 min-w-[200px] bg-gray-50/50 p-6 rounded-3xl border border-gray-100">
+                            <span class="text-xs font-bold text-gray-400 block mb-2 uppercase">Lead Presenter</span>
+                            <div class="flex justify-between items-end">
+                                <span class="text-3xl font-black text-gray-800">张晓明</span>
+                                <span class="text-lg font-mono text-indigo-500 font-bold">2023010412</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 min-w-[200px] bg-gray-50/50 p-6 rounded-3xl border border-gray-100">
+                            <span class="text-xs font-bold text-gray-400 block mb-2 uppercase">Team Members</span>
+                            <div class="flex gap-6">
+                                <span class="text-2xl font-bold text-gray-700">李 华</span>
+                                <span class="text-2xl font-bold text-gray-700">王 强</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 底部进度步进 -->
+                <div class="flex items-center justify-between border-t border-gray-100 pt-[3vh] relative z-10">
+                    <div class="flex items-center gap-3 opacity-20">
+                        <span class="w-8 h-8 rounded-full border border-gray-400 flex items-center justify-center font-bold text-xs">1</span>
+                        <span class="text-[1vw] font-bold">准备就绪</span>
+                    </div>
+                    <div class="h-[1px] flex-1 mx-4 bg-gray-200"></div>
+                    <div class="flex items-center gap-4 text-indigo-600">
+                        <span class="w-12 h-12 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold text-xl shadow-xl shadow-indigo-200">2</span>
+                        <span class="text-[1.8vw] font-black">PPT 讲解演示</span>
+                    </div>
+                    <div class="h-[1px] flex-1 mx-4 bg-gray-200"></div>
+                    <div class="flex items-center gap-3 opacity-20">
+                        <span class="w-8 h-8 rounded-full border border-gray-400 flex items-center justify-center font-bold text-xs">3</span>
+                        <span class="text-[1vw] font-bold">评审评分环节</span>
+                    </div>
+                    <div class="h-[1px] flex-1 mx-4 bg-gray-200"></div>
+                    <div class="flex items-center gap-3 opacity-20 text-gray-400">
+                        <i class="fas fa-check-double"></i>
+                        <span class="text-[1vw] font-bold">答辩结束</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右侧：榜单与倒计时 (占用约 40%) -->
+        <div class="flex-1 flex flex-col gap-[2vh]">
+            <!-- 计时卡片 -->
+            <div class="glass-card p-[2vw] rounded-[2vw] bg-white text-gray-900 flex flex-col items-center border-2 border-indigo-200">
+                <p class="text-indigo-600 font-black tracking-widest text-[0.7vw] mb-2 uppercase">Evaluation Remaining</p>
+                <div class="timer-font text-[6vw] font-black leading-none mb-4" id="big-timer">09:45</div>
+                <div class="w-full h-1.5 bg-gray-200 rounded-full overflow-hidden">
+                    <div class="h-full bg-indigo-500 transition-all duration-1000" id="progress-bar" style="width: 75%"></div>
+                </div>
+            </div>
+
+            <!-- 全量排行榜：支持内部滚动 -->
+            <div class="glass-card flex-1 rounded-[2vw] flex flex-col overflow-hidden border-t-[0.5vh] border-indigo-600">
+                <div class="px-[1.5vw] py-[1.5vh] border-b border-gray-100 flex justify-between items-center bg-white">
+                    <h3 class="text-[1.2vw] font-black flex items-center gap-2">
+                        <i class="fas fa-list-ol text-indigo-500"></i> 实时得分排行榜
+                    </h3>
+                    <span class="px-2 py-0.5 bg-gray-100 rounded text-[0.7vw] font-bold text-gray-500">Total 12 Groups</span>
+                </div>
+                
+                <div class="flex-1 overflow-y-auto custom-scroll p-[1vw] space-y-[1vh]">
+                    <!-- 第一名：使用紫色高亮 -->
+                    <div class="flex items-center gap-4 p-[1.2vw] rounded-2xl bg-indigo-50 border border-indigo-100">
+                        <div class="w-8 h-8 flex items-center justify-center bg-indigo-600 text-white rounded-lg font-black text-sm">1</div>
+                        <div class="flex-1">
+                            <p class="font-black text-[1vw] text-gray-800">智能感知实验室项目</p>
+                            <p class="text-[0.7vw] text-indigo-400 font-bold uppercase">Group 01</p>
+                        </div>
+                        <div class="text-[1.8vw] font-black text-indigo-700 timer-font">94.50</div>
+                    </div>
+                    
+                    <!-- 第二名 -->
+                    <div class="flex items-center gap-4 p-[1vw] rounded-2xl bg-gray-50 border border-gray-100">
+                        <div class="w-8 h-8 flex items-center justify-center bg-gray-300 text-gray-600 rounded-lg font-black text-sm">2</div>
+                        <div class="flex-1">
+                            <p class="font-bold text-[0.9vw] text-gray-700">警务大数据实战平台</p>
+                            <p class="text-[0.7vw] text-gray-400 font-bold uppercase">Group 04</p>
+                        </div>
+                        <div class="text-[1.5vw] font-black text-gray-600 timer-font">91.20</div>
+                    </div>
+
+                    <!-- 循环占位 -->
+                    <div class="flex items-center gap-4 p-[1vw] rounded-2xl bg-gray-50/50 border border-gray-100 opacity-60">
+                        <div class="w-8 h-8 flex items-center justify-center bg-gray-200 text-gray-400 rounded-lg font-black text-sm">3</div>
+                        <div class="flex-1">
+                            <p class="font-bold text-[0.9vw] text-gray-400 italic">正在等待评分生成...</p>
+                        </div>
+                        <i class="fas fa-spinner fa-spin text-gray-300"></i>
+                    </div>
+                    <div class="flex items-center gap-4 p-[1vw] rounded-2xl border border-dashed border-gray-200 opacity-40">
+                        <div class="w-8 h-8 flex items-center justify-center text-gray-300 font-black text-sm">4</div>
+                        <div class="flex-1">
+                            <p class="font-bold text-[0.9vw] text-gray-300 italic">未开赛</p>
+                        </div>
+                    </div>
+                    <!-- 可根据需求继续添加更多组别 -->
+                </div>
+
+                <!-- 底部：候场组 -->
+                <div class="p-[1.5vw] bg-indigo-600 text-white">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-[0.6vw] font-black uppercase tracking-widest opacity-80">Next Session</span>
+                        <div class="flex items-center gap-1">
+                            <i class="fas fa-walking"></i>
+                            <span class="text-[0.7vw] font-bold">请就位准备</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-[1.4vw] font-black truncate">大数据研判平台</p>
+                            <p class="text-[0.8vw] text-indigo-100 opacity-70">第 03 组 · 候场中</p>
+                        </div>
+                        <i class="fas fa-chevron-right opacity-30 text-2xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 实时时钟精确到秒
+        function updateClock() {
+            const now = new Date();
+            const timeStr = now.getHours().toString().padStart(2, '0') + ":" + 
+                            now.getMinutes().toString().padStart(2, '0') + ":" + 
+                            now.getSeconds().toString().padStart(2, '0');
+            document.getElementById('current-time').textContent = timeStr;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        // 倒计时逻辑
+        let seconds = 585; 
+        const totalSec = 600; 
+        function updateTimer() {
+            if (seconds > 0) {
+                seconds--;
+                const m = Math.floor(seconds / 60);
+                const s = seconds % 60;
+                document.getElementById('big-timer').textContent = 
+                    m.toString().padStart(2, '0') + ":" + s.toString().padStart(2, '0');
+                
+                // 进度条适配
+                const percent = (seconds / totalSec) * 100;
+                document.getElementById('progress-bar').style.width = percent + '%';
+
+                if(seconds < 60) {
+                    document.getElementById('big-timer').style.color = "#F87171";
+                }
+            }
+        }
+        setInterval(updateTimer, 1000);
+    </script>
+</body>
+</html>

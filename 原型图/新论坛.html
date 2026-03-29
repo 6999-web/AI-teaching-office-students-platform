@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社区讨论 - 现代化论坛</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8fafc;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        .post-card:hover {
+            border-color: #3b82f6;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .sidebar-item:hover {
+            background-color: #f1f5f9;
+        }
+        .tag-pill:hover {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col text-slate-800">
+
+    <!-- 顶部导航 / 搜索栏区域 -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-[1400px] mx-auto px-6 h-20 flex items-center justify-between gap-8">
+            <div class="flex items-center gap-4 flex-1">
+                <div class="relative w-full max-w-xl">
+                    <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input type="text" placeholder="搜索帖子标题、关键词..." class="w-full pl-11 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition-all">
+                </div>
+                <select class="px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:outline-none">
+                    <option>全部状态</option>
+                    <option>精华帖子</option>
+                    <option>最新发布</option>
+                </select>
+            </div>
+            <button class="flex items-center gap-2 px-6 py-3 bg-slate-900 hover:bg-black text-white rounded-xl font-bold transition-all shadow-lg active:scale-95">
+                <i class="fas fa-plus"></i>
+                <span>发布帖子</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-[1400px] w-full mx-auto p-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- 左侧：帖子列表 (占 8 列) -->
+        <div class="lg:col-span-8 space-y-6">
+            
+            <!-- 发帖引导卡片 -->
+            <div class="p-6 bg-white rounded-2xl border border-slate-200 flex items-center justify-between shadow-sm">
+                <div class="flex items-center gap-5">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-500 rounded-full flex items-center justify-center">
+                        <i class="far fa-lightbulb text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-slate-900">有新的想法或问题？</h3>
+                        <p class="text-sm text-slate-400">发起讨论，与同学们一起交流学习心得</p>
+                    </div>
+                </div>
+                <button class="px-6 py-2.5 bg-slate-900 text-white rounded-lg font-bold hover:bg-black transition-all">发起讨论</button>
+            </div>
+
+            <!-- 帖子列表项 1 -->
+            <article class="post-card p-8 bg-white rounded-2xl border border-slate-100 shadow-sm transition-all cursor-pointer">
+                <div class="flex justify-between items-start mb-4">
+                    <h2 class="text-xl font-black text-slate-900 group-hover:text-blue-600">士大夫s</h2>
+                    <span class="text-xs font-bold text-blue-500 bg-blue-50 px-2 py-1 rounded">课程讨论</span>
+                </div>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    阿松大啊。这里是讨论内容的简要预览，通过增加行高和内容展示空间，使页面看起来更加丰富契合 Web 端。
+                </p>
+                <div class="flex items-center justify-between pt-6 border-t border-slate-50">
+                    <div class="flex items-center gap-4 text-xs font-medium text-slate-400">
+                        <span class="flex items-center gap-1.5"><i class="far fa-user"></i> 张老师</span>
+                        <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt"></i> 3月23日 10:07</span>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <span class="flex items-center gap-1.5 text-slate-400 text-sm"><i class="far fa-comment-dots"></i> 0 回复</span>
+                        <span class="flex items-center gap-1.5 text-slate-400 text-sm"><i class="far fa-eye"></i> 12 浏览</span>
+                        <button class="text-slate-300 hover:text-red-500 transition-colors"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 帖子列表项 2 (填充内容) -->
+            <article class="post-card p-8 bg-white rounded-2xl border border-slate-100 shadow-sm transition-all cursor-pointer">
+                <div class="flex justify-between items-start mb-4">
+                    <h2 class="text-xl font-black text-slate-900">关于模型评估的几个疑问点</h2>
+                    <span class="text-xs font-bold text-emerald-500 bg-emerald-50 px-2 py-1 rounded">模型评估</span>
+                </div>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    在进行交叉验证时，我发现模型在不同数据集上的表现差异较大，想请教一下各位老师关于过拟合的处理建议方案...
+                </p>
+                <div class="flex items-center justify-between pt-6 border-t border-slate-50">
+                    <div class="flex items-center gap-4 text-xs font-medium text-slate-400">
+                        <span class="flex items-center gap-1.5"><i class="far fa-user"></i> 李同学</span>
+                        <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt"></i> 3月22日 14:30</span>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <span class="flex items-center gap-1.5 text-blue-500 text-sm font-bold"><i class="far fa-comment-dots"></i> 4 回复</span>
+                        <span class="flex items-center gap-1.5 text-slate-400 text-sm"><i class="far fa-eye"></i> 85 浏览</span>
+                        <button class="text-red-500 transition-colors"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 加载更多占位 -->
+            <div class="py-10 flex flex-col items-center justify-center text-slate-300">
+                <div class="w-10 h-1 border-t-2 border-slate-100 mb-4"></div>
+                <p class="text-sm font-medium">没有更多帖子了</p>
+            </div>
+        </div>
+
+        <!-- 右侧：侧边栏 (占 4 列) -->
+        <div class="lg:col-span-4 space-y-8">
+            
+            <!-- 热门话题 -->
+            <section class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <h3 class="text-lg font-black text-slate-900 mb-5 flex items-center justify-between">
+                    热门话题
+                    <i class="fas fa-fire text-orange-500 text-sm"></i>
+                </h3>
+                <div class="space-y-4">
+                    <a href="#" class="sidebar-item group block p-3 rounded-xl transition-all">
+                        <div class="flex justify-between items-start mb-1">
+                            <span class="font-bold text-slate-800 group-hover:text-blue-600">士大夫s</span>
+                            <span class="text-[10px] text-slate-400">0 回复</span>
+                        </div>
+                        <p class="text-xs text-slate-400 flex justify-between">
+                            <span>张老师</span>
+                            <span>03-23</span>
+                        </p>
+                    </a>
+                    <a href="#" class="sidebar-item group block p-3 rounded-xl transition-all">
+                        <div class="flex justify-between items-start mb-1">
+                            <span class="font-bold text-slate-800 group-hover:text-blue-600">人工智能实践创新</span>
+                            <span class="text-[10px] text-slate-400">12 回复</span>
+                        </div>
+                        <p class="text-xs text-slate-400 flex justify-between">
+                            <span>陈教授</span>
+                            <span>03-22</span>
+                        </p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 活跃榜 -->
+            <section class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <h3 class="text-lg font-black text-slate-900 mb-5 flex items-center justify-between">
+                    活跃榜
+                    <i class="fas fa-chart-line text-blue-500 text-sm"></i>
+                </h3>
+                <div class="space-y-5">
+                    <div class="flex items-center gap-4">
+                        <div class="relative">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" class="w-12 h-12 rounded-full border-2 border-amber-400 p-0.5 bg-slate-50">
+                            <span class="absolute -top-1 -right-1 w-5 h-5 bg-amber-400 text-white text-[10px] font-bold rounded-full flex items-center justify-center border-2 border-white">1</span>
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-bold text-slate-800">张老师</p>
+                            <p class="text-xs text-slate-400">1 帖子 · 0 回复</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 话题标签 (网格化填充空间) -->
+            <section class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <h3 class="text-lg font-black text-slate-900 mb-5">话题标签</h3>
+                <div class="flex flex-wrap gap-2">
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">课程讨论</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">项目分享</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">技术求助</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">学习笔记</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">答辩经验</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">就业指导</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">数据治理</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">模型评估</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">案例分析</a>
+                    <a href="#" class="tag-pill px-4 py-2 bg-slate-100 text-slate-600 rounded-lg text-xs font-bold transition-all">实践创新</a>
+                </div>
+            </section>
+
+            <!-- 页脚统计 / 版权 -->
+            <div class="pt-4 text-slate-300 text-[10px] space-y-2">
+                <p class="flex justify-between"><span>帖子总数: 4,291</span><span>在线用户: 104</span></p>
+                <p>© 2026 人工智能教学平台 · 课程社区</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- 右下角悬浮按钮 -->
+    <div class="fixed bottom-8 right-8 flex flex-col gap-3">
+        <button class="w-12 h-12 bg-white border border-slate-200 shadow-xl rounded-full flex items-center justify-center text-slate-400 hover:text-blue-500 transition-all">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+
+</body>
+</html>

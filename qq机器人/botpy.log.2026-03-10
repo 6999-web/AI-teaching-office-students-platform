@@ -1,0 +1,620 @@
+2026-03-09 10:23:47,393	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 10:23:47,650	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！
+2026-03-09 10:40:18,115	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 10:40:18,236	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！
+2026-03-09 10:45:11,757	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 10:45:11,850	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！
+2026-03-09 10:47:06,487	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 10:47:06,615	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！
+2026-03-09 10:54:34,725	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 10:54:34,842	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 5631
+2026-03-09 10:54:35,441	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 10:54:35,441	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 10:54:35,441	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 10:54:35,441	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 10:54:35,567	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 10:54:35,666	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「机器人1903137757」启动成功！
+2026-03-09 10:54:35,666	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 10:54:35,666	[INFO]	(bot_dev.py:24)on_ready	机器人「机器人1903137757」准备就绪!
+2026-03-09 10:54:35,896	[INFO]	(bot_dev.py:32)on_ready	已加入的频道数量: 0
+2026-03-09 10:57:13,781	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 10:57:13,886	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！
+2026-03-09 11:02:33,292	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 11:02:33,440	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 5705
+2026-03-09 11:02:33,800	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 11:02:33,800	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 11:02:33,800	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 11:02:33,800	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 11:02:33,918	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 11:02:34,029	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 11:02:34,029	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 11:02:34,029	[INFO]	(bot_dev.py:24)on_ready	机器人「小爱」准备就绪!
+2026-03-09 11:02:34,195	[INFO]	(bot_dev.py:32)on_ready	已加入的频道数量: 0
+2026-03-09 11:17:04,639	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 11:17:04,758	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 4834
+2026-03-09 11:17:05,144	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 11:17:05,145	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 11:17:05,145	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 11:17:05,145	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 11:17:05,238	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 11:17:05,321	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 11:17:05,323	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 11:17:05,324	[INFO]	(bot_dev.py:24)on_ready	机器人「小爱」准备就绪!
+2026-03-09 11:17:05,493	[INFO]	(bot_dev.py:32)on_ready	已加入的频道数量: 0
+2026-03-09 11:27:31,551	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 11:27:31,668	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 4207
+2026-03-09 11:27:32,074	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 11:27:32,074	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 11:27:32,074	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 11:27:32,074	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 11:27:32,186	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 11:27:32,271	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 11:27:32,271	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 11:27:32,271	[INFO]	(bot_dev.py:24)on_ready	机器人「小爱」准备就绪!
+2026-03-09 11:27:32,463	[INFO]	(bot_dev.py:32)on_ready	已加入的频道数量: 0
+2026-03-09 11:29:01,051	[INFO]	(bot_dev.py:79)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  备课大纲
+2026-03-09 11:29:01,733	[INFO]	(bot_dev.py:85)on_group_at_message_create	触发群聊关键字[备课/教案]，已回复
+2026-03-09 11:55:35,623	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 11:55:35,720	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 2523
+2026-03-09 11:55:36,070	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 11:55:36,070	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 11:55:36,070	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 11:55:36,071	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 11:55:36,156	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 11:55:36,257	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 11:55:36,257	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 11:55:36,257	[INFO]	(bot_dev.py:24)on_ready	机器人「小爱」准备就绪!
+2026-03-09 11:55:36,419	[INFO]	(bot_dev.py:32)on_ready	已加入的频道数量: 0
+2026-03-09 12:25:36,137	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 12:25:36,137	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 12:25:41,142	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 12:25:41,142	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 12:25:41,143	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 12:25:41,236	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 12:25:41,291	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 12:25:41,291	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 12:55:41,219	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 12:55:41,219	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 12:55:46,233	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 12:55:46,233	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 12:55:46,233	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 12:55:46,484	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 12:55:46,622	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-09 12:55:46,684	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 12:55:46,684	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 14:27:01,281	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 14:27:01,283	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 14:27:06,298	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 14:27:06,306	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 14:27:06,310	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 14:27:15,583	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 14:27:15,657	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 14:27:15,658	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 14:28:38,669	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 14:28:38,669	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 14:28:43,673	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 14:28:43,674	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 14:28:43,674	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 14:28:43,779	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 14:28:43,847	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 14:28:43,847	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 14:56:32,167	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 14:56:32,378	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-09 14:56:32,714	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 14:56:32,714	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 14:56:32,714	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 14:56:32,714	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 14:56:32,870	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 14:56:32,981	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 14:56:32,981	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 14:56:32,982	[INFO]	(bot_dev.py:100)on_ready	机器人「小爱」准备就绪!
+2026-03-09 14:56:32,983	[WARNING]	(bot_dev.py:42)fetch_commands_from_api	获取指令配置失败: HTTP 404
+2026-03-09 14:56:32,984	[WARNING]	(bot_dev.py:59)fetch_groups_from_api	获取群列表失败: HTTP 404
+2026-03-09 14:56:33,164	[INFO]	(bot_dev.py:122)on_ready	已加入的频道数量: 0
+2026-03-09 14:58:43,761	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 14:58:43,761	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 14:58:48,769	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 14:58:48,769	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 14:58:48,769	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 14:58:48,867	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 14:58:48,956	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7063
+2026-03-09 14:58:49,024	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 14:58:49,025	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 15:01:32,989	[WARNING]	(bot_dev.py:42)fetch_commands_from_api	获取指令配置失败: HTTP 404
+2026-03-09 15:01:32,991	[WARNING]	(bot_dev.py:59)fetch_groups_from_api	获取群列表失败: HTTP 404
+2026-03-09 15:02:25,623	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 15:02:25,719	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 6847
+2026-03-09 15:02:26,085	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 15:02:26,085	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 15:02:26,085	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 15:02:26,085	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 15:02:26,181	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 15:02:26,303	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 15:02:26,303	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 15:02:26,303	[INFO]	(bot_dev.py:100)on_ready	机器人「小爱」准备就绪!
+2026-03-09 15:02:26,316	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:02:26,322	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:02:26,477	[INFO]	(bot_dev.py:122)on_ready	已加入的频道数量: 0
+2026-03-09 15:07:26,342	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:07:26,348	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:08:11,896	[INFO]	(bot_dev.py:172)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  备课大纲
+2026-03-09 15:08:12,120	[INFO]	(bot_dev.py:79)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  备课大纲
+2026-03-09 15:08:12,521	[INFO]	(bot_dev.py:180)on_group_at_message_create	群聊指令匹配成功，回复: 老师您好，最新的飞书备课资料已经更新，请注意查看群通知哦！
+2026-03-09 15:08:12,536	[ERROR]	(http.py:76)_handle_response	[botpy] 接口请求异常，请求连接: https://sandbox.api.sgroup.qq.com/v2/groups/63A60F4341EDF8CA3B2B4807235F0365/messages, 错误代码: 400, 返回内容: {'message': '消息被去重，请检查请求msgseq', 'code': 40054005, 'err_code': 40054005, 'trace_id': '1b3d3227369ef8ef201eed743ffe813d'}, trace_id:1b3d3227369ef8ef201eed743ffe813d
+2026-03-09 15:12:26,366	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:12:26,367	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:17:26,368	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:17:26,371	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:21:13,580	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 15:21:13,709	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 5719
+2026-03-09 15:21:14,074	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 15:21:14,074	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 15:21:14,075	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 15:21:14,075	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 15:21:14,159	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 15:21:14,244	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 15:21:14,244	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 15:21:14,244	[INFO]	(bot_dev.py:100)on_ready	机器人「小爱」准备就绪!
+2026-03-09 15:21:14,247	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:21:14,249	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:21:14,429	[INFO]	(bot_dev.py:122)on_ready	已加入的频道数量: 0
+2026-03-09 15:26:14,274	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:26:14,276	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:28:48,847	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 15:28:48,848	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 15:28:53,848	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 15:28:53,848	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 15:28:53,848	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 15:28:53,949	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 15:28:54,020	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 15:28:54,020	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 15:31:14,291	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:31:14,294	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:36:14,324	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:36:14,330	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:41:14,339	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:41:14,341	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:46:14,365	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:46:14,367	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:51:14,141	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 15:51:14,141	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 15:51:14,375	[INFO]	(bot_dev.py:40)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:51:14,377	[INFO]	(bot_dev.py:57)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:51:19,150	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 15:51:19,150	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 15:51:19,150	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 15:51:19,256	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 15:51:19,354	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 15:51:19,354	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 15:56:01,186	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-09 15:56:01,313	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 3631
+2026-03-09 15:56:01,710	[INFO]	(client.py:181)_bot_init	[botpy] 程序启动...
+2026-03-09 15:56:01,710	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 15:56:01,710	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 15:56:01,711	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 15:56:01,800	[INFO]	(gateway.py:142)ws_identify	[botpy] 鉴权中...
+2026-03-09 15:56:01,912	[INFO]	(gateway.py:85)on_message	[botpy] 机器人「小爱」启动成功！
+2026-03-09 15:56:01,915	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 15:56:01,915	[INFO]	(bot_dev.py:127)on_ready	机器人「小爱」准备就绪!
+2026-03-09 15:56:01,926	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 15:56:01,928	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 15:56:02,094	[INFO]	(bot_dev.py:149)on_ready	已加入的频道数量: 0
+2026-03-09 15:58:53,930	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 15:58:53,930	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 15:58:58,929	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 15:58:58,929	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 15:58:58,930	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 15:58:59,028	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 15:58:59,109	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 15:58:59,109	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 16:01:01,943	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:01:01,948	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:01:24,672	[INFO]	(bot_dev.py:79)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  你好
+2026-03-09 16:01:24,698	[INFO]	(bot_dev.py:207)on_group_at_message_create	收到来自QQ群聊 7852B19C2339CE45BBD9C41CDFCD99B8 的消息:  你好
+2026-03-09 16:01:26,364	[ERROR]	(http.py:76)_handle_response	[botpy] 接口请求异常，请求连接: https://sandbox.api.sgroup.qq.com/v2/groups/63A60F4341EDF8CA3B2B4807235F0365/messages, 错误代码: 400, 返回内容: {'message': '消息被去重，请检查请求msgseq', 'code': 40054005, 'err_code': 40054005, 'trace_id': '089036b0420ab936f87cd9d56fc67454'}, trace_id:089036b0420ab936f87cd9d56fc67454
+2026-03-09 16:06:01,961	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:06:01,964	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:11:01,982	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:11:01,985	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:16:01,995	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:16:01,998	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:18:21,586	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 16:18:21,587	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 16:18:21,592	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 16:18:21,617	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 16:18:26,629	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 16:18:26,633	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 16:18:26,633	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 16:18:26,662	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 16:18:26,663	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 16:18:26,664	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 16:18:26,756	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 16:18:26,774	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 16:18:26,827	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 16:18:26,827	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 16:18:26,853	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 16:18:26,854	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 16:21:02,016	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:21:02,021	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:26:02,023	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:26:02,028	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:31:02,046	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:31:02,048	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:36:02,057	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:36:02,059	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:41:02,072	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:41:02,073	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:46:02,092	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 16:46:02,097	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 16:48:26,737	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 16:48:26,737	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 16:48:31,745	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 16:48:31,745	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 16:48:31,745	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 16:48:31,861	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 16:48:31,929	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 16:48:31,929	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 16:51:07,360	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 16:51:13,352	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 16:56:18,367	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 16:56:24,361	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:01:30,349	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 17:01:35,344	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:06:41,351	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 17:06:46,356	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:11:52,356	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 17:11:58,353	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:17:04,355	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 17:17:10,350	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:18:31,842	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 17:18:31,842	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 17:18:36,852	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 17:18:36,853	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 17:18:36,853	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 17:18:36,967	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 17:18:37,125	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-09 17:18:37,198	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 17:18:37,198	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 17:22:16,356	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 17:22:22,354	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:27:28,368	[WARNING]	(bot_dev.py:56)fetch_commands_from_api	获取指令配置异常: 
+2026-03-09 17:27:34,363	[WARNING]	(bot_dev.py:73)fetch_groups_from_api	获取群列表异常: 
+2026-03-09 17:32:34,362	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 17:32:34,365	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 17:37:34,381	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 17:37:34,383	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 17:42:34,389	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 17:42:34,391	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 17:47:34,396	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 17:47:34,397	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 17:48:36,950	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 17:48:36,950	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 17:48:41,958	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 17:48:41,958	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 17:48:41,958	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 17:48:42,078	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 17:48:42,140	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 17:48:42,140	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 17:52:34,404	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 17:52:34,405	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 17:57:34,420	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 17:57:34,421	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:02:34,438	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:02:34,444	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:07:34,465	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:07:34,467	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:12:34,481	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:12:34,484	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:17:34,495	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:17:34,499	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:18:42,060	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 18:18:42,061	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 18:18:47,073	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 18:18:47,073	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 18:18:47,073	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 18:18:47,180	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 18:18:47,249	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 18:18:47,249	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 18:22:34,506	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:22:34,508	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:27:34,519	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:27:34,523	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:32:34,526	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:32:34,529	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:37:34,544	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:37:34,548	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:42:34,568	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:42:34,569	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:47:34,566	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:47:34,568	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:48:47,161	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 18:48:47,161	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 18:48:52,169	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 18:48:52,169	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 18:48:52,169	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 18:48:52,270	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 18:48:52,342	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 18:48:52,343	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 18:52:34,583	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:52:34,586	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 18:57:34,591	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 18:57:34,593	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:02:34,598	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:02:34,602	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:07:34,614	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:07:34,617	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:12:34,624	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:12:34,627	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:17:34,637	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:17:34,640	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:18:52,251	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 19:18:52,251	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 19:18:57,260	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 19:18:57,261	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 19:18:57,261	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 19:18:57,387	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 19:18:57,614	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-09 19:18:57,691	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 19:18:57,691	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 19:22:34,643	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:22:34,646	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:27:34,660	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:27:34,663	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:32:34,662	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:32:34,665	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:37:34,661	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:37:34,664	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:42:34,671	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:42:34,675	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:47:34,686	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:47:34,689	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:48:57,369	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 19:48:57,370	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 19:49:02,383	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 19:49:02,383	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 19:49:02,384	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 19:49:02,503	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 19:49:02,590	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 19:49:02,590	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 19:52:34,700	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:52:34,703	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 19:56:50,617	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 19:56:50,617	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 19:56:55,630	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 19:56:55,630	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 19:56:55,631	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 19:56:55,741	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 19:56:55,802	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 19:56:55,802	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 19:57:34,711	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 19:57:34,715	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:02:34,729	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:02:34,732	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:07:34,752	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:07:34,754	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:12:34,777	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:12:34,781	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:17:34,792	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:17:34,797	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:22:34,817	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:22:34,821	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:26:55,722	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 20:26:55,723	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 20:27:00,726	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 20:27:00,728	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 20:27:00,728	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 20:27:00,875	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 20:27:00,952	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 20:27:00,953	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 20:27:34,838	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:27:34,840	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:32:34,847	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:32:34,851	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:37:34,860	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:37:34,863	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:42:34,882	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:42:34,885	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:47:34,912	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:47:34,914	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:52:34,912	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:52:34,914	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 20:57:00,856	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 20:57:00,857	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 20:57:05,872	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 20:57:05,873	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 20:57:05,873	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 20:57:06,004	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 20:57:06,074	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 20:57:06,074	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 20:57:34,928	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 20:57:34,932	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:02:34,952	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:02:34,954	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:02:54,676	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 21:02:54,677	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 21:02:59,692	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 21:02:59,692	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 21:02:59,692	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 21:02:59,796	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 21:02:59,861	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 21:02:59,861	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 21:07:34,964	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:07:34,967	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:12:34,990	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:12:34,994	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:17:34,992	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:17:34,998	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:22:35,014	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:22:35,018	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:27:35,038	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:27:35,043	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:32:35,067	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:32:35,071	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:32:59,776	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 21:32:59,776	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 21:33:04,795	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 21:33:04,796	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 21:33:04,796	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 21:33:04,920	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 21:33:05,145	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-09 21:33:05,249	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 21:33:05,250	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 21:37:35,079	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:37:35,084	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:42:35,093	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:42:35,097	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:47:35,101	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:47:35,105	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:52:35,114	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:52:35,120	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 21:57:35,138	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 21:57:35,143	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:02:35,150	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:02:35,152	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:03:04,898	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 22:03:04,898	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 22:03:09,899	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 22:03:09,900	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 22:03:09,900	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 22:03:10,016	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 22:03:10,096	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 22:03:10,096	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 22:07:35,162	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:07:35,168	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:12:35,202	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:12:35,206	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:17:35,221	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:17:35,225	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:22:35,229	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:22:35,234	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:27:35,243	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:27:35,247	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:32:35,270	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:32:35,274	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:33:09,995	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 22:33:09,995	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 22:33:15,017	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 22:33:15,017	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 22:33:15,018	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 22:33:15,153	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 22:33:15,253	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 22:33:15,253	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 22:37:35,288	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:37:35,294	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:42:35,311	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:42:35,315	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:47:35,334	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:47:35,337	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:52:35,336	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:52:35,339	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 22:57:35,352	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 22:57:35,355	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:02:35,378	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:02:35,381	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:03:15,136	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 23:03:15,136	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 23:03:20,147	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 23:03:20,149	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 23:03:20,149	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 23:03:20,268	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 23:03:20,344	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 23:03:20,344	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 23:07:35,381	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:07:35,384	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:12:35,403	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:12:35,407	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:17:35,426	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:17:35,427	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:22:35,431	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:22:35,434	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:27:35,456	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:27:35,458	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:32:35,455	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:32:35,457	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:33:20,264	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-09 23:33:20,264	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 23:33:25,269	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 23:33:25,270	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 23:33:25,270	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 23:33:25,376	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 23:33:25,582	[INFO]	(robot.py:65)update_access_token	[botpy] access_token expires_in 7200
+2026-03-09 23:33:25,649	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 23:33:25,649	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 23:37:35,468	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:37:35,472	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:42:35,484	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:42:35,487	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:47:35,498	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:47:35,502	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:47:40,769	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 23:47:40,770	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 23:47:45,777	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 23:47:45,777	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 23:47:45,778	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 23:47:45,894	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 23:47:46,004	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 23:47:46,005	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 23:49:43,822	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-09 23:49:43,823	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-09 23:49:48,838	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-09 23:49:48,839	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-09 23:49:48,839	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-09 23:49:48,954	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-09 23:49:49,104	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-09 23:49:49,104	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-09 23:52:35,509	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:52:35,511	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-09 23:57:35,528	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-09 23:57:35,532	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:02:35,561	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:02:35,567	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:05:00,377	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-10 00:05:00,378	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-10 00:05:05,390	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-10 00:05:05,391	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-10 00:05:05,391	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-10 00:05:06,750	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-10 00:05:07,395	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-10 00:05:07,395	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-10 00:07:35,567	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:07:35,571	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:12:35,570	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:12:35,571	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:17:36,107	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:17:36,110	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:17:39,018	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 1006, 返回信息: None
+2026-03-10 00:17:39,018	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-10 00:17:44,031	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-10 00:17:44,032	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-10 00:17:44,032	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-10 00:17:44,183	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-10 00:17:44,247	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-10 00:17:44,247	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-10 00:22:36,120	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:22:36,124	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:27:36,135	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:27:36,139	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:32:36,163	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:32:36,168	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:37:36,177	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:37:36,179	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:42:36,185	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:42:36,187	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:47:36,319	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:47:36,419	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:47:44,163	[INFO]	(gateway.py:56)on_closed	[botpy] 关闭, 返回码: 4009, 返回信息: Session timed out
+2026-03-10 00:47:44,163	[INFO]	(gateway.py:134)ws_connect	[botpy] ws关闭, 停止接收消息!
+2026-03-10 00:47:49,173	[INFO]	(connection.py:60)multi_run	[botpy] 最大并发连接数: 1, 启动会话数: 1
+2026-03-10 00:47:49,174	[INFO]	(client.py:242)bot_connect	[botpy] 会话启动中...
+2026-03-10 00:47:49,174	[INFO]	(gateway.py:115)ws_connect	[botpy] 启动中...
+2026-03-10 00:47:49,312	[INFO]	(gateway.py:175)ws_resume	[botpy] 重连启动...
+2026-03-10 00:47:49,386	[INFO]	(gateway.py:90)on_message	[botpy] 机器人重连成功! 
+2026-03-10 00:47:49,386	[INFO]	(gateway.py:223)_send_heart	[botpy] 心跳维持启动...
+2026-03-10 00:52:36,566	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:52:36,675	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 00:57:36,825	[INFO]	(bot_dev.py:52)fetch_commands_from_api	从API获取到 0 条指令配置
+2026-03-10 00:57:36,914	[INFO]	(bot_dev.py:69)fetch_groups_from_api	从API获取到 0 个绑定群
+2026-03-10 10:00:51,843	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-10 10:00:51,962	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！
+2026-03-10 11:38:51,989	[INFO]	(client.py:162)_bot_login	[botpy] 登录机器人账号中...
+2026-03-10 11:38:52,083	[ERROR]	(robot.py:63)update_access_token	[botpy] 获取token失败，请检查appid和secret填写是否正确！

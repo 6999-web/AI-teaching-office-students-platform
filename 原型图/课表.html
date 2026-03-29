@@ -1,0 +1,133 @@
+import React, { useState } from 'react';
+import { ChevronLeft, ChevronRight, Calendar, MapPin, User, Clock, ExternalLink } from 'lucide-react';
+
+const Timetable = () => {
+  const [currentWeek, setCurrentWeek] = useState(1);
+
+  // 模拟课程数据
+  const courses = [
+    { day: 2, slot: 1, name: "数据库原理", loc: "仙湖校区教学楼 J502", teacher: "林教授", type: "major" },
+    { day: 2, slot: 2, name: "数据库原理", loc: "仙湖校区教学楼 3", teacher: "林教授", type: "major" },
+    { day: 2, slot: 3, name: "大学体育", loc: "仙湖校区操场", teacher: "王教练", type: "common" },
+    { day: 4, slot: 1, name: "毛泽东思想", loc: "仙湖校区教学楼 404", teacher: "张老师", type: "politics" },
+    { day: 4, slot: 2, name: "毛泽东思想", loc: "仙湖校区教学楼 4", teacher: "张老师", type: "politics" },
+    { day: 4, slot: 3, name: "Python 编程", loc: "仙湖校区教学楼 J503", teacher: "赵博士", type: "tech" },
+    { day: 1, slot: 4, name: "匹克球", loc: "体育馆", teacher: "李教练", type: "common" },
+    { day: 3, slot: 4, name: "Scala 语言", loc: "仙湖校区", teacher: "孙教授", type: "tech" },
+  ];
+
+  const days = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
+  const dates = ["03月09日", "03月10日", "03月11日", "03月12日", "03月13日", "03月14日", "03月15日"];
+  const slots = [
+    { label: "上午一", time: "08:30-10:50" },
+    { label: "上午二", time: "11:00-12:20" },
+    { label: "下午", time: "14:30-17:20" },
+    { label: "晚上", time: "19:30-21:30" },
+  ];
+
+  // 颜色映射系统 (大厂柔和色)
+  const colorMap = {
+    major: "bg-orange-50 text-orange-700 border-orange-100",
+    tech: "bg-blue-50 text-blue-700 border-blue-100",
+    politics: "bg-green-50 text-green-700 border-green-100",
+    common: "bg-pink-50 text-pink-700 border-pink-100",
+  };
+
+  return (
+    <div className="min-h-screen bg-[#F5F7FA] p-6 font-sans">
+      {/* 顶部控制栏 */}
+      <div className="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="flex items-center gap-4">
+          <div className="bg-white p-2 rounded-lg shadow-sm">
+            <Calendar className="text-[#1B63F2] w-6 h-6" />
+          </div>
+          <div>
+            <h1 className="text-xl font-bold text-[#1F2329]">我的周课表</h1>
+            <p className="text-xs text-[#8F959E]">2025-2026 学年 第二学期</p>
+          </div>
+        </div>
+
+        <div className="flex items-center bg-white rounded-lg shadow-sm p-1 border border-[#E5E6EB]">
+          <button className="p-2 hover:bg-gray-100 rounded-md transition-colors">
+            <ChevronLeft size={20} />
+          </button>
+          <span className="px-6 font-semibold text-sm">第 {currentWeek} 周 (本周)</span>
+          <button className="p-2 hover:bg-gray-100 rounded-md transition-colors">
+            <ChevronRight size={20} />
+          </button>
+        </div>
+      </div>
+
+      {/* 课表主体 */}
+      <div className="max-w-7xl mx-auto bg-white rounded-xl shadow-sm border border-[#E5E6EB] overflow-hidden">
+        <div className="grid grid-cols-8">
+          {/* 左上角交叉区 */}
+          <div className="p-4 border-b border-r border-[#F2F3F5] bg-[#FAFAFB] flex flex-col items-center justify-center">
+            <span className="text-xs text-[#8F959E] font-medium">3月</span>
+          </div>
+
+          {/* 星期表头 */}
+          {days.map((day, idx) => (
+            <div key={idx} className={`p-4 border-b border-[#F2F3F5] text-center ${idx < 6 ? 'border-r' : ''} bg-[#FAFAFB]`}>
+              <div className="text-sm font-bold text-[#1F2329]">{day}</div>
+              <div className="text-[11px] text-[#8F959E] mt-1">{dates[idx]}</div>
+            </div>
+          ))}
+
+          {/* 课程网格 */}
+          {slots.map((slot, slotIdx) => (
+            <React.Fragment key={slotIdx}>
+              {/* 时间侧边栏 */}
+              <div className="p-4 border-b border-r border-[#F2F3F5] bg-[#FAFAFB] text-center">
+                <div className="text-xs font-bold text-[#1F2329] mb-1">{slot.label}</div>
+                <div className="text-[10px] text-[#8F959E] leading-tight">{slot.time}</div>
+              </div>
+
+              {/* 每日课程单元格 */}
+              {[1, 2, 3, 4, 5, 6, 7].map((dayNum) => {
+                const course = courses.find(c => c.day === dayNum && c.slot === slotIdx + 1);
+                return (
+                  <div key={dayNum} className={`p-2 border-b border-[#F2F3F5] min-h-[140px] relative transition-colors hover:bg-gray-50/50 ${dayNum < 7 ? 'border-r' : ''}`}>
+                    {course && (
+                      <div className={`h-full w-full rounded-lg p-3 border-l-4 shadow-sm flex flex-col justify-between transition-transform hover:scale-[1.02] cursor-pointer ${colorMap[course.type]}`}>
+                        <div>
+                          <h3 className="text-sm font-bold leading-snug mb-2">{course.name}</h3>
+                          <div className="flex items-start gap-1.5 opacity-80 mb-1">
+                            <MapPin size={12} className="mt-0.5 flex-shrink-0" />
+                            <span className="text-[11px] leading-tight">{course.loc}</span>
+                          </div>
+                          <div className="flex items-center gap-1.5 opacity-80">
+                            <User size={12} className="flex-shrink-0" />
+                            <span className="text-[11px] leading-tight">{course.teacher}</span>
+                          </div>
+                        </div>
+                        <div className="flex justify-end mt-2">
+                          <ExternalLink size={12} className="opacity-40 hover:opacity-100" />
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </React.Fragment>
+          ))}
+        </div>
+      </div>
+
+      {/* 底部备注 */}
+      <div className="max-w-7xl mx-auto mt-6 flex justify-between items-center text-[11px] text-[#8F959E]">
+        <div className="flex gap-4">
+          <div className="flex items-center gap-1.5"><span className="w-2 h-2 rounded-full bg-orange-400"></span> 专业课</div>
+          <div className="flex items-center gap-1.5"><span className="w-2 h-2 rounded-full bg-blue-400"></span> 选修/技术</div>
+          <div className="flex items-center gap-1.5"><span className="w-2 h-2 rounded-full bg-green-400"></span> 公共/政治</div>
+          <div className="flex items-center gap-1.5"><span className="w-2 h-2 rounded-full bg-pink-400"></span> 体育/实操</div>
+        </div>
+        <div className="flex items-center gap-2 italic">
+          <Clock size={12} /> 数据最后同步时间：2026-03-09 08:30 (源自超星学习通)
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Timetable;

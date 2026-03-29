@@ -1,0 +1,13 @@
+appid: "1903141082"
+token: "1zjPD8npLhPDuCz8JXXyhHVPGMQ7Xpf8"
+secret: "6wneWPIC61wsoligfeeefgiknquz4AGN"
+api_base: "http://127.0.0.1:8000/api/v1/qq-robot"
+
+# AI智能对话配置
+# 提供商: zhipu/glm(智谱AI), doubao(豆包), qwen(阿里通义), xunfei(讯飞)
+ai_provider: "zhipu"
+# API Key (智谱AI)
+api_key: "c5133af691af3f61f5a6d9e2353b5c37.Jypp3NDoWw1H56wM"
+# 模型名称
+# 智谱: glm-4-flash, glm-4, glm-3-turbo
+ai_model: "glm-4-flash"

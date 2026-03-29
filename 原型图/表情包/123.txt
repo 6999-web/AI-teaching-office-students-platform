@@ -1,0 +1,756 @@
+<table class="table table-hover top_no_border">
+                    <tbody><tr>
+                        <th>图片</th>
+                        <th>名称</th>
+                        <th>对应Emoji</th>
+                    </tr>
+    <tr>
+  <td><img alt="[微笑]" src="/images/60/douyin/1f642.png" height="64" width="64"></td>
+  <td>[微笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%82"><span class="emoji_font line">🙂</span>呵呵</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[害羞]" src="/images/60/douyin/1f60a.png" height="64" width="64"></td>
+  <td>[害羞]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%8A"><span class="emoji_font line">😊</span>羞涩微笑</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[击掌]" src="/images/60/douyin/1f64c.png" height="64" width="64"></td>
+  <td>[击掌]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%8C"><span class="emoji_font line">🙌</span>举双手</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[左上]" src="/images/60/douyin/1f446.png" height="64" width="64"></td>
+  <td>[左上]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%86"><span class="emoji_font line">👆</span>反手食指向上指</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[握手]" src="/images/60/douyin/1f91d.png" height="64" width="64"></td>
+  <td>[握手]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%9D"><span class="emoji_font line">🤝</span>握手</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[18禁]" src="/images/60/douyin/1f51e.png" height="64" width="64"></td>
+  <td>[18禁]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%94%9E"><span class="emoji_font line">🔞</span>18禁</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[菜刀]" src="/images/60/douyin/1f52a.png" height="64" width="64"></td>
+  <td>[菜刀]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%94%AA"><span class="emoji_font line">🔪</span>菜刀</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[爱心]" src="/images/60/douyin/2764.png" height="64" width="64"></td>
+  <td>[爱心]</td>
+  <td>
+  <a href="/zh-hans/emoji/%E2%9D%A4"><span class="emoji_font line">❤</span>红心</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[心碎]" src="/images/60/douyin/1f494.png" height="64" width="64"></td>
+  <td>[心碎]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%92%94"><span class="emoji_font line">💔</span>心碎</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[便便]" src="/images/60/douyin/1f4a9.png" height="64" width="64"></td>
+  <td>[便便]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%92%A9"><span class="emoji_font line">💩</span>大便</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[惊讶]" src="/images/60/douyin/1f632.png" height="64" width="64"></td>
+  <td>[惊讶]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%B2"><span class="emoji_font line">😲</span>震惊</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[调皮]" src="/images/60/douyin/1f61b.png" height="64" width="64"></td>
+  <td>[调皮]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%9B"><span class="emoji_font line">😛</span>吐舌</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[礼物]" src="/images/60/douyin/1f381.png" height="64" width="64"></td>
+  <td>[礼物]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8E%81"><span class="emoji_font line">🎁</span>礼物</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[蛋糕]" src="/images/60/douyin/1f382.png" height="64" width="64"></td>
+  <td>[蛋糕]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8E%82"><span class="emoji_font line">🎂</span>生日蛋糕</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[派对]" src="/images/60/douyin/1f389.png" height="64" width="64"></td>
+  <td>[派对]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8E%89"><span class="emoji_font line">🎉</span>拉炮彩带</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[不看]" src="/images/60/douyin/1f648.png" height="64" width="64"></td>
+  <td>[不看]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%88"><span class="emoji_font line">🙈</span>非礼勿视</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[炸弹]" src="/images/60/douyin/1f4a3.png" height="64" width="64"></td>
+  <td>[炸弹]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%92%A3"><span class="emoji_font line">💣</span>炸弹</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[憨笑]" src="/images/60/douyin/1f600.png" height="64" width="64"></td>
+  <td>[憨笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%80"><span class="emoji_font line">😀</span>嘿嘿</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[悠闲]" src="/images/60/douyin/1f6ac.png" height="64" width="64"></td>
+  <td>[悠闲]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%9A%AC"><span class="emoji_font line">🚬</span>香烟</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[晕]" src="/images/60/douyin/1f635.png" height="64" width="64"></td>
+  <td>[晕]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%B5"><span class="emoji_font line">😵</span>晕头转向</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[囧]" src="/images/60/douyin/1f644.png" height="64" width="64"></td>
+  <td>[囧]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%84"><span class="emoji_font line">🙄</span>翻白眼</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[阴险]" src="/images/60/douyin/1f60f.png" height="64" width="64"></td>
+  <td>[阴险]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%8F"><span class="emoji_font line">😏</span>得意</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[惊恐]" src="/images/60/douyin/1f628.png" height="64" width="64"></td>
+  <td>[惊恐]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A8"><span class="emoji_font line">😨</span>害怕</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[难过]" src="/images/60/douyin/1f641.png" height="64" width="64"></td>
+  <td>[难过]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%81"><span class="emoji_font line">🙁</span>微微不满</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[斜眼]" src="/images/60/douyin/1f612.png" height="64" width="64"></td>
+  <td>[斜眼]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%92"><span class="emoji_font line">😒</span>不高兴</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[左哼哼]" src="/images/60/douyin/1f624.png" height="64" width="64"></td>
+  <td>[左哼哼]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A4"><span class="emoji_font line">😤</span>傲慢</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[右哼哼]" src="/images/60/douyin/1f624-new.png" height="64" width="64"></td>
+  <td>[右哼哼]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A4"><span class="emoji_font line">😤</span>傲慢</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[咒骂]" src="/images/60/douyin/1f92c.png" height="64" width="64"></td>
+  <td>[咒骂]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%AC"><span class="emoji_font line">🤬</span>嘴上有符号的脸</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[咖啡]" src="/images/60/douyin/2615.png" height="64" width="64"></td>
+  <td>[咖啡]</td>
+  <td>
+  <a href="/zh-hans/emoji/%E2%98%95"><span class="emoji_font line">☕</span>热饮</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[西瓜]" src="/images/60/douyin/1f349.png" height="64" width="64"></td>
+  <td>[西瓜]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8D%89"><span class="emoji_font line">🍉</span>西瓜</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[衰]" src="/images/60/douyin/1f622.png" height="64" width="64"></td>
+  <td>[衰]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A2"><span class="emoji_font line">😢</span>哭</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[太阳]" src="/images/60/douyin/1f31e.png" height="64" width="64"></td>
+  <td>[太阳]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8C%9E"><span class="emoji_font line">🌞</span>微笑的太阳</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[月亮]" src="/images/60/douyin/1f31c.png" height="64" width="64"></td>
+  <td>[月亮]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8C%9C"><span class="emoji_font line">🌜</span>微笑的下弦月</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[发]" src="/images/60/douyin/1f005.png" height="64" width="64"></td>
+  <td>[发]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%80%85"><span class="emoji_font line">🀅</span>麻将牌发财</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[猪头]" src="/images/60/douyin/1f437.png" height="64" width="64"></td>
+  <td>[猪头]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%90%B7"><span class="emoji_font line">🐷</span>猪头</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[凋谢]" src="/images/60/douyin/1f940.png" height="64" width="64"></td>
+  <td>[凋谢]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A5%80"><span class="emoji_font line">🥀</span>枯萎的花</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[红包]" src="/images/60/douyin/1f9e7.png" height="64" width="64"></td>
+  <td>[红包]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A7%A7"><span class="emoji_font line">🧧</span>红包</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[拳头]" src="/images/60/douyin/270a.png" height="64" width="64"></td>
+  <td>[拳头]</td>
+  <td>
+  <a href="/zh-hans/emoji/%E2%9C%8A"><span class="emoji_font line">✊</span>举起拳头</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[胜利]" src="/images/60/douyin/270c.png" height="64" width="64"></td>
+  <td>[胜利]</td>
+  <td>
+  <a href="/zh-hans/emoji/%E2%9C%8C"><span class="emoji_font line">✌</span>胜利手势</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[抱拳]" src="/images/60/douyin/1f64f.png" height="64" width="64"></td>
+  <td>[抱拳]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%8F"><span class="emoji_font line">🙏</span>双手合十</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[闭嘴]" src="/images/60/douyin/1f910.png" height="64" width="64"></td>
+  <td>[闭嘴]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%90"><span class="emoji_font line">🤐</span>闭嘴</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[弱]" src="/images/60/douyin/1f44e.png" height="64" width="64"></td>
+  <td>[弱]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%8E"><span class="emoji_font line">👎</span>拇指向下</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[左边]" src="/images/60/douyin/1f448.png" height="64" width="64"></td>
+  <td>[左边]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%88"><span class="emoji_font line">👈</span>反手食指向左指</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[右边]" src="/images/60/douyin/1f449.png" height="64" width="64"></td>
+  <td>[右边]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%89"><span class="emoji_font line">👉</span>反手食指向右指</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[送心]" src="/images/60/douyin/1f970.png" height="64" width="64"></td>
+  <td>[送心]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A5%B0"><span class="emoji_font line">🥰</span>喜笑颜开</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[耶]" src="/images/60/douyin/270c-new.png" height="64" width="64"></td>
+  <td>[耶]</td>
+  <td>
+  <a href="/zh-hans/emoji/%E2%9C%8C"><span class="emoji_font line">✌</span>胜利手势</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[捂脸]" src="/images/60/douyin/1f926.png" height="64" width="64"></td>
+  <td>[捂脸]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%A6"><span class="emoji_font line">🤦</span>捂脸</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[色]" src="/images/60/douyin/1f60d.png" height="64" width="64"></td>
+  <td>[色]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%8D"><span class="emoji_font line">😍</span>花痴</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[打脸]" src="/images/60/douyin/1f915.png" height="64" width="64"></td>
+  <td>[打脸]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%95"><span class="emoji_font line">🤕</span>受伤</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[大笑]" src="/images/60/douyin/1f604.png" height="64" width="64"></td>
+  <td>[大笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%84"><span class="emoji_font line">😄</span>大笑</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[哈欠]" src="/images/60/douyin/1f971.png" height="64" width="64"></td>
+  <td>[哈欠]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A5%B1"><span class="emoji_font line">🥱</span>打呵欠</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[震惊]" src="/images/60/douyin/1f92f.png" height="64" width="64"></td>
+  <td>[震惊]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%AF"><span class="emoji_font line">🤯</span>爆炸头</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[大金牙]" src="/images/60/douyin/1f9b7.png" height="64" width="64"></td>
+  <td>[大金牙]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A6%B7"><span class="emoji_font line">🦷</span>牙齿</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[偷笑]" src="/images/60/douyin/1f92d.png" height="64" width="64"></td>
+  <td>[偷笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%AD"><span class="emoji_font line">🤭</span>不说</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[石化]" src="/images/60/douyin/1f630.png" height="64" width="64"></td>
+  <td>[石化]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%B0"><span class="emoji_font line">😰</span>冷汗</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[思考]" src="/images/60/douyin/1f914.png" height="64" width="64"></td>
+  <td>[思考]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%94"><span class="emoji_font line">🤔</span>想一想</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[可怜]" src="/images/60/douyin/1f97a.png" height="64" width="64"></td>
+  <td>[可怜]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A5%BA"><span class="emoji_font line">🥺</span>恳求的脸</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[嘘]" src="/images/60/douyin/1f92b.png" height="64" width="64"></td>
+  <td>[嘘]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%AB"><span class="emoji_font line">🤫</span>安静的脸</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[撇嘴]" src="/images/60/douyin/1f615.png" height="64" width="64"></td>
+  <td>[撇嘴]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%95"><span class="emoji_font line">😕</span>困扰</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[尴尬]" src="/images/60/douyin/1f605.png" height="64" width="64"></td>
+  <td>[尴尬]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%85"><span class="emoji_font line">😅</span>苦笑</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[笑哭]" src="/images/60/douyin/1f602.png" height="64" width="64"></td>
+  <td>[笑哭]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%82"><span class="emoji_font line">😂</span>笑哭了</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[生病]" src="/images/60/douyin/1f637.png" height="64" width="64"></td>
+  <td>[生病]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%B7"><span class="emoji_font line">😷</span>感冒</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[奸笑]" src="/images/60/douyin/1f60f-new.png" height="64" width="64"></td>
+  <td>[奸笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%8F"><span class="emoji_font line">😏</span>得意</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[得意]" src="/images/60/douyin/1f60e.png" height="64" width="64"></td>
+  <td>[得意]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%8E"><span class="emoji_font line">😎</span>墨镜笑脸</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[坏笑]" src="/images/60/douyin/1f62c.png" height="64" width="64"></td>
+  <td>[坏笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%AC"><span class="emoji_font line">😬</span>龇牙咧嘴</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[抓狂]" src="/images/60/douyin/1f62b.png" height="64" width="64"></td>
+  <td>[抓狂]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%AB"><span class="emoji_font line">😫</span>累</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[钱]" src="/images/60/douyin/1f911.png" height="64" width="64"></td>
+  <td>[钱]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%91"><span class="emoji_font line">🤑</span>发财</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[亲亲]" src="/images/60/douyin/1f61a.png" height="64" width="64"></td>
+  <td>[亲亲]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%9A"><span class="emoji_font line">😚</span>羞涩亲亲</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[恐惧]" src="/images/60/douyin/1f631.png" height="64" width="64"></td>
+  <td>[恐惧]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%B1"><span class="emoji_font line">😱</span>吓死了</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[愉快]" src="/images/60/douyin/1f604-new.png" height="64" width="64"></td>
+  <td>[愉快]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%84"><span class="emoji_font line">😄</span>大笑</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[玫瑰]" src="/images/60/douyin/1f339.png" height="64" width="64"></td>
+  <td>[玫瑰]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8C%B9"><span class="emoji_font line">🌹</span>玫瑰</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[快哭了]" src="/images/60/douyin/1f625.png" height="64" width="64"></td>
+  <td>[快哭了]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A5"><span class="emoji_font line">😥</span>失望但如释重负</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[翻白眼]" src="/images/60/douyin/1f644-new.png" height="64" width="64"></td>
+  <td>[翻白眼]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%84"><span class="emoji_font line">🙄</span>翻白眼</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[赞]" src="/images/60/douyin/1f44d.png" height="64" width="64"></td>
+  <td>[赞]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%8D"><span class="emoji_font line">👍</span>拇指向上</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[鼓掌]" src="/images/60/douyin/1f44f.png" height="64" width="64"></td>
+  <td>[鼓掌]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%8F"><span class="emoji_font line">👏</span>鼓掌</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[感谢]" src="/images/60/douyin/1f64f-new.png" height="64" width="64"></td>
+  <td>[感谢]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%8F"><span class="emoji_font line">🙏</span>双手合十</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[嘴唇]" src="/images/60/douyin/1f444.png" height="64" width="64"></td>
+  <td>[嘴唇]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%84"><span class="emoji_font line">👄</span>嘴</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[胡瓜]" src="/images/60/douyin/1f952.png" height="64" width="64"></td>
+  <td>[胡瓜]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A5%92"><span class="emoji_font line">🥒</span>黄瓜</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[流泪]" src="/images/60/douyin/1f622-new.png" height="64" width="64"></td>
+  <td>[流泪]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A2"><span class="emoji_font line">😢</span>哭</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[啤酒]" src="/images/60/douyin/1f37a.png" height="64" width="64"></td>
+  <td>[啤酒]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8D%BA"><span class="emoji_font line">🍺</span>啤酒</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[我想静静]" src="/images/60/douyin/1f611.png" height="64" width="64"></td>
+  <td>[我想静静]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%91"><span class="emoji_font line">😑</span>无语</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[委屈]" src="/images/60/douyin/1f641-new.png" height="64" width="64"></td>
+  <td>[委屈]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%99%81"><span class="emoji_font line">🙁</span>微微不满</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[飞吻]" src="/images/60/douyin/1f618.png" height="64" width="64"></td>
+  <td>[飞吻]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%98"><span class="emoji_font line">😘</span>飞吻</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[再见]" src="/images/60/douyin/1f44b.png" height="64" width="64"></td>
+  <td>[再见]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%8B"><span class="emoji_font line">👋</span>挥手</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[听歌]" src="/images/60/douyin/1f3a7.png" height="64" width="64"></td>
+  <td>[听歌]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8E%A7"><span class="emoji_font line">🎧</span>耳机</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[发怒]" src="/images/60/douyin/1f621.png" height="64" width="64"></td>
+  <td>[发怒]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%A1"><span class="emoji_font line">😡</span>怒火中烧</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[绝望的凝视]" src="/images/60/douyin/1f61e.png" height="64" width="64"></td>
+  <td>[绝望的凝视]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%9E"><span class="emoji_font line">😞</span>失望</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[看]" src="/images/60/douyin/1f436.png" height="64" width="64"></td>
+  <td>[看]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%90%B6"><span class="emoji_font line">🐶</span>狗脸</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[熊吉]" src="/images/60/douyin/1f43b.png" height="64" width="64"></td>
+  <td>[熊吉]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%90%BB"><span class="emoji_font line">🐻</span>熊</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[骷髅]" src="/images/60/douyin/1f480.png" height="64" width="64"></td>
+  <td>[骷髅]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%92%80"><span class="emoji_font line">💀</span>头骨</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[黑脸]" src="/images/60/douyin/1f31a.png" height="64" width="64"></td>
+  <td>[黑脸]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8C%9A"><span class="emoji_font line">🌚</span>微笑的朔月</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[呲牙]" src="/images/60/douyin/1f601.png" height="64" width="64"></td>
+  <td>[呲牙]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%81"><span class="emoji_font line">😁</span>嘻嘻</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[吐]" src="/images/60/douyin/1f92e.png" height="64" width="64"></td>
+  <td>[吐]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%AE"><span class="emoji_font line">🤮</span>呕吐</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[流汗]" src="/images/60/douyin/1f613.png" height="64" width="64"></td>
+  <td>[流汗]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%93"><span class="emoji_font line">😓</span>汗</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[摸头]" src="/images/60/douyin/1f60c.png" height="64" width="64"></td>
+  <td>[摸头]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%8C"><span class="emoji_font line">😌</span>松了口气</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[红脸]" src="/images/60/douyin/1f633.png" height="64" width="64"></td>
+  <td>[红脸]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%B3"><span class="emoji_font line">😳</span>脸红</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[尬笑]" src="/images/60/douyin/1f605-new.png" height="64" width="64"></td>
+  <td>[尬笑]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%85"><span class="emoji_font line">😅</span>苦笑</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[做鬼脸]" src="/images/60/douyin/1f61c.png" height="64" width="64"></td>
+  <td>[做鬼脸]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%9C"><span class="emoji_font line">😜</span>单眼吐舌</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[睡]" src="/images/60/douyin/1f62a.png" height="64" width="64"></td>
+  <td>[睡]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%AA"><span class="emoji_font line">😪</span>困</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[惊喜]" src="/images/60/douyin/1f929.png" height="64" width="64"></td>
+  <td>[惊喜]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%A9"><span class="emoji_font line">🤩</span>好崇拜哦</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[敲打]" src="/images/60/douyin/1f915-new.png" height="64" width="64"></td>
+  <td>[敲打]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%95"><span class="emoji_font line">🤕</span>受伤</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[吐彩虹]" src="/images/60/douyin/1f308.png" height="64" width="64"></td>
+  <td>[吐彩虹]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%8C%88"><span class="emoji_font line">🌈</span>彩虹</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[大哭]" src="/images/60/douyin/1f62d.png" height="64" width="64"></td>
+  <td>[大哭]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%98%AD"><span class="emoji_font line">😭</span>放声大哭</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[比心]" src="/images/60/douyin/1f91e.png" height="64" width="64"></td>
+  <td>[比心]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%9E"><span class="emoji_font line">🤞</span>交叉的手指</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[强壮]" src="/images/60/douyin/1f4aa.png" height="64" width="64"></td>
+  <td>[强壮]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%92%AA"><span class="emoji_font line">💪</span>肌肉</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[碰拳]" src="/images/60/douyin/1f91b.png" height="64" width="64"></td>
+  <td>[碰拳]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%A4%9B"><span class="emoji_font line">🤛</span>朝左的拳头</a>
+  </td>
+</tr>
+<tr>
+  <td><img alt="[OK]" src="/images/60/douyin/1f44c.png" height="64" width="64"></td>
+  <td>[OK]</td>
+  <td>
+  <a href="/zh-hans/emoji/%F0%9F%91%8C"><span class="emoji_font line">👌</span>OK</a>
+  </td>
+</tr>
+</tbody></table>
